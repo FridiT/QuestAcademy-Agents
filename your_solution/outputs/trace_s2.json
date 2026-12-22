@@ -1,0 +1,107 @@
+[
+  {
+    "step": 1,
+    "agent": "travel_agent",
+    "action": "propose",
+    "summary": "פותח משימה ל-s2: 5 מטיילים, 2027-03-11 עד 2027-03-15, תקציב 17,500 ש\"ח, יעדים: ETH, ATH, LON",
+    "round": 1
+  },
+  {
+    "step": 2,
+    "agent": "documents",
+    "action": "veto",
+    "summary": "כשירים: ETH, LON. נפסלו: ATH (דרכון: הדרכון של יעל פג ב-2027-05-20, ואתונה דורשת תוקף עד 2027-06-15)",
+    "round": 1
+  },
+  {
+    "step": 3,
+    "agent": "itinerary",
+    "action": "propose",
+    "summary": "ETH: T-ETH-B1 ו-T-ETH-B2, לינה ב-H-ETH-1, 13 פעילויות (נבחרה מתוך 5148 מסגרות שעומדות במדרגות ובתקציב)",
+    "round": 1
+  },
+  {
+    "step": 4,
+    "agent": "travel_agent",
+    "action": "approve",
+    "summary": "code_check: מזהים, ימים, שעות פתיחה, שבת, חפיפות וזמני העברה תקינים",
+    "round": 1
+  },
+  {
+    "step": 5,
+    "agent": "accessibility",
+    "action": "approve",
+    "summary": "אין מדרגות מעל המגבלה ואין צמחוני במקום לא מתאים",
+    "round": 1
+  },
+  {
+    "step": 6,
+    "agent": "budget",
+    "action": "veto",
+    "summary": "עלות 17,750 ש\"ח מתוך 17,500 (תקרות: רן 3,525/3,200). תקציב: העלות הכוללת 17,750 ש\"ח מעל התקציב של 17,500 ש\"ח; תקרה אישית: העלות של רן היא 3,525 ש\"ח, מעל התקרה של 3,200 ש\"ח",
+    "round": 1
+  },
+  {
+    "step": 7,
+    "agent": "budget",
+    "action": "veto",
+    "summary": "LON: אף אחת מ-2288 מסגרות התחבורה והלינה לא עומדת בתקציב ובתקרות. הזולה עולה 21,305 ש\"ח מתוך 17,500",
+    "round": 1
+  },
+  {
+    "step": 8,
+    "agent": "travel_agent",
+    "action": "revise",
+    "summary": "בוחר את ETH: 2 פסילות פתוחות, 3 רצונות נענו, 17,750 ש\"ח",
+    "round": 1
+  },
+  {
+    "step": 9,
+    "agent": "travel_agent",
+    "action": "revise",
+    "summary": "מחזיר ל-itinerary 2 פסילות: תקציב: העלות הכוללת 17,750 ש\"ח מעל התקציב של 17,500 ש\"ח; תקרה אישית: העלות של רן היא 3,525 ש\"ח, מעל התקרה של 3,200 ש\"ח",
+    "round": 2
+  },
+  {
+    "step": 10,
+    "agent": "itinerary",
+    "action": "revise",
+    "summary": "רן הוצא/ה מ-4 פעילויות (חיסכון 380 ש\"ח)",
+    "round": 2
+  },
+  {
+    "step": 11,
+    "agent": "travel_agent",
+    "action": "approve",
+    "summary": "code_check: מזהים, ימים, שעות פתיחה, שבת, חפיפות וזמני העברה תקינים",
+    "round": 2
+  },
+  {
+    "step": 12,
+    "agent": "accessibility",
+    "action": "approve",
+    "summary": "אין מדרגות מעל המגבלה ואין צמחוני במקום לא מתאים",
+    "round": 2
+  },
+  {
+    "step": 13,
+    "agent": "budget",
+    "action": "approve",
+    "summary": "עלות 17,370 ש\"ח מתוך 17,500 (תקרות: רן 3,145/3,200)",
+    "round": 2
+  },
+  {
+    "step": 14,
+    "agent": "budget",
+    "action": "approve",
+    "summary": "כל הנימוקים המספריים ב-tradeoffs תואמים לחישוב",
+    "round": 2
+  },
+  {
+    "step": 15,
+    "agent": "travel_agent",
+    "action": "approve",
+    "summary": "תוכנית feasible ל-ETH: 17,370 ש\"ח מתוך 17,500, 6 tradeoffs",
+    "round": 2
+  }
+]

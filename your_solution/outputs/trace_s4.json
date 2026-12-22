@@ -1,0 +1,184 @@
+[
+  {
+    "step": 1,
+    "agent": "travel_agent",
+    "action": "propose",
+    "summary": "פותח משימה ל-s4: 5 מטיילים, 2027-03-07 עד 2027-03-11, תקציב 17,000 ש\"ח, יעדים: ETH, ATH, LON",
+    "round": 1
+  },
+  {
+    "step": 2,
+    "agent": "documents",
+    "action": "veto",
+    "summary": "כשירים: LON. נפסלו: ETH (abroad_only: אילת (ETH) אינה בחו\"ל, וההנהלה דורשת יעד בחו\"ל); ATH (דרכון: הדרכון של יעל פג ב-2027-05-20, ואתונה דורשת תוקף עד 2027-06-11)",
+    "round": 1
+  },
+  {
+    "step": 3,
+    "agent": "budget",
+    "action": "veto",
+    "summary": "LON: אף אחת מ-2288 מסגרות התחבורה והלינה לא עומדת בתקציב ובתקרות. הזולה עולה 21,305 ש\"ח מתוך 17,000",
+    "round": 1
+  },
+  {
+    "step": 4,
+    "agent": "travel_agent",
+    "action": "escalate",
+    "summary": "אין תוכנית שעומדת בכל האילוצים: abroad_only: אילת (ETH) אינה בחו\"ל, וההנהלה דורשת יעד בחו\"ל; דרכון: הדרכון של יעל פג ב-2027-05-20, ואתונה דורשת תוקף עד 2027-06-11; תקציב: התוכנית הזולה ביותר ללונדון (LON) עולה 21,305 ש\"ח עוד לפני פעילויות, מעל 17,000",
+    "round": 1
+  },
+  {
+    "step": 5,
+    "agent": "itinerary",
+    "action": "propose",
+    "summary": "חלופה (passport): ATH: T-ATH-F1 ו-T-ATH-R1, לינה ב-H-ATH-2, 13 פעילויות (נבחרה מתוך 1144 מסגרות שעומדות במדרגות ובתקציב)",
+    "round": 1
+  },
+  {
+    "step": 6,
+    "agent": "travel_agent",
+    "action": "approve",
+    "summary": "code_check: מזהים, ימים, שעות פתיחה, שבת, חפיפות וזמני העברה תקינים",
+    "round": 1
+  },
+  {
+    "step": 7,
+    "agent": "accessibility",
+    "action": "approve",
+    "summary": "אין מדרגות מעל המגבלה ואין צמחוני במקום לא מתאים",
+    "round": 1
+  },
+  {
+    "step": 8,
+    "agent": "budget",
+    "action": "veto",
+    "summary": "עלות 20,110 ש\"ח מתוך 17,000 (תקרות: רן 4,020/4,500). תקציב: העלות הכוללת 20,110 ש\"ח מעל התקציב של 17,000 ש\"ח",
+    "round": 1
+  },
+  {
+    "step": 9,
+    "agent": "travel_agent",
+    "action": "revise",
+    "summary": "מחזיר ל-itinerary 1 פסילות: תקציב: העלות הכוללת 20,110 ש\"ח מעל התקציב של 17,000 ש\"ח",
+    "round": 1
+  },
+  {
+    "step": 10,
+    "agent": "itinerary",
+    "action": "revise",
+    "summary": "הוצאו 28 השתתפויות בפעילויות (חיסכון 3,155 ש\"ח)",
+    "round": 1
+  },
+  {
+    "step": 11,
+    "agent": "travel_agent",
+    "action": "approve",
+    "summary": "code_check: מזהים, ימים, שעות פתיחה, שבת, חפיפות וזמני העברה תקינים",
+    "round": 1
+  },
+  {
+    "step": 12,
+    "agent": "accessibility",
+    "action": "approve",
+    "summary": "אין מדרגות מעל המגבלה ואין צמחוני במקום לא מתאים",
+    "round": 1
+  },
+  {
+    "step": 13,
+    "agent": "budget",
+    "action": "approve",
+    "summary": "עלות 16,955 ש\"ח מתוך 17,000 (תקרות: רן 3,330/4,500)",
+    "round": 1
+  },
+  {
+    "step": 14,
+    "agent": "itinerary",
+    "action": "propose",
+    "summary": "חלופה (budget): LON: T-LON-F2 ו-T-LON-R2, לינה ב-H-LON-3, 3 פעילויות (נבחרה מתוך 2288 מסגרות שעומדות במדרגות ובתקציב)",
+    "round": 1
+  },
+  {
+    "step": 15,
+    "agent": "travel_agent",
+    "action": "approve",
+    "summary": "code_check: מזהים, ימים, שעות פתיחה, שבת, חפיפות וזמני העברה תקינים",
+    "round": 1
+  },
+  {
+    "step": 16,
+    "agent": "accessibility",
+    "action": "approve",
+    "summary": "אין מדרגות מעל המגבלה ואין צמחוני במקום לא מתאים",
+    "round": 1
+  },
+  {
+    "step": 17,
+    "agent": "budget",
+    "action": "approve",
+    "summary": "עלות 21,530 ש\"ח מתוך 17,000 (תקרות: רן 4,165/4,500)",
+    "round": 1
+  },
+  {
+    "step": 18,
+    "agent": "itinerary",
+    "action": "propose",
+    "summary": "חלופה (abroad_only): ETH: T-ETH-B1 ו-T-ETH-B2, לינה ב-H-ETH-1, 14 פעילויות (נבחרה מתוך 5148 מסגרות שעומדות במדרגות ובתקציב)",
+    "round": 1
+  },
+  {
+    "step": 19,
+    "agent": "travel_agent",
+    "action": "approve",
+    "summary": "code_check: מזהים, ימים, שעות פתיחה, שבת, חפיפות וזמני העברה תקינים",
+    "round": 1
+  },
+  {
+    "step": 20,
+    "agent": "accessibility",
+    "action": "approve",
+    "summary": "אין מדרגות מעל המגבלה ואין צמחוני במקום לא מתאים",
+    "round": 1
+  },
+  {
+    "step": 21,
+    "agent": "budget",
+    "action": "veto",
+    "summary": "עלות 18,450 ש\"ח מתוך 17,000 (תקרות: רן 3,665/4,500). תקציב: העלות הכוללת 18,450 ש\"ח מעל התקציב של 17,000 ש\"ח",
+    "round": 1
+  },
+  {
+    "step": 22,
+    "agent": "travel_agent",
+    "action": "revise",
+    "summary": "מחזיר ל-itinerary 1 פסילות: תקציב: העלות הכוללת 18,450 ש\"ח מעל התקציב של 17,000 ש\"ח",
+    "round": 1
+  },
+  {
+    "step": 23,
+    "agent": "itinerary",
+    "action": "revise",
+    "summary": "הוצאו 14 השתתפויות בפעילויות (חיסכון 1,580 ש\"ח)",
+    "round": 1
+  },
+  {
+    "step": 24,
+    "agent": "travel_agent",
+    "action": "approve",
+    "summary": "code_check: מזהים, ימים, שעות פתיחה, שבת, חפיפות וזמני העברה תקינים",
+    "round": 1
+  },
+  {
+    "step": 25,
+    "agent": "accessibility",
+    "action": "approve",
+    "summary": "אין מדרגות מעל המגבלה ואין צמחוני במקום לא מתאים",
+    "round": 1
+  },
+  {
+    "step": 26,
+    "agent": "budget",
+    "action": "approve",
+    "summary": "עלות 16,870 ש\"ח מתוך 17,000 (תקרות: רן 3,285/4,500)",
+    "round": 1
+  }
+]

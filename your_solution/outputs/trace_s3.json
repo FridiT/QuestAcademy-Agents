@@ -1,0 +1,93 @@
+[
+  {
+    "step": 1,
+    "agent": "travel_agent",
+    "action": "propose",
+    "summary": "פותח משימה ל-s3: 5 מטיילים, 2027-03-21 עד 2027-03-25, תקציב 30,000 ש\"ח, יעדים: ETH, ATH, LON",
+    "round": 1
+  },
+  {
+    "step": 2,
+    "agent": "documents",
+    "action": "veto",
+    "summary": "כשירים: ETH, LON. נפסלו: ATH (דרכון: הדרכון של יעל פג ב-2027-05-20, ואתונה דורשת תוקף עד 2027-06-25)",
+    "round": 1
+  },
+  {
+    "step": 3,
+    "agent": "itinerary",
+    "action": "propose",
+    "summary": "ETH: T-ETH-B1 ו-T-ETH-B2, לינה ב-H-ETH-1, 14 פעילויות (נבחרה מתוך 5148 מסגרות שעומדות במדרגות ובתקציב)",
+    "round": 1
+  },
+  {
+    "step": 4,
+    "agent": "travel_agent",
+    "action": "approve",
+    "summary": "code_check: מזהים, ימים, שעות פתיחה, שבת, חפיפות וזמני העברה תקינים",
+    "round": 1
+  },
+  {
+    "step": 5,
+    "agent": "accessibility",
+    "action": "approve",
+    "summary": "אין מדרגות מעל המגבלה ואין צמחוני במקום לא מתאים",
+    "round": 1
+  },
+  {
+    "step": 6,
+    "agent": "budget",
+    "action": "approve",
+    "summary": "עלות 18,450 ש\"ח מתוך 30,000 (תקרות: רן 3,665/6,000)",
+    "round": 1
+  },
+  {
+    "step": 7,
+    "agent": "itinerary",
+    "action": "propose",
+    "summary": "LON: T-LON-F2 ו-T-LON-R2, לינה ב-H-LON-2, H-LON-3, 13 פעילויות (נבחרה מתוך 1975 מסגרות שעומדות במדרגות ובתקציב)",
+    "round": 1
+  },
+  {
+    "step": 8,
+    "agent": "travel_agent",
+    "action": "approve",
+    "summary": "code_check: מזהים, ימים, שעות פתיחה, שבת, חפיפות וזמני העברה תקינים",
+    "round": 1
+  },
+  {
+    "step": 9,
+    "agent": "accessibility",
+    "action": "approve",
+    "summary": "אין מדרגות מעל המגבלה ואין צמחוני במקום לא מתאים",
+    "round": 1
+  },
+  {
+    "step": 10,
+    "agent": "budget",
+    "action": "approve",
+    "summary": "עלות 29,060 ש\"ח מתוך 30,000 (תקרות: רן 5,780/6,000)",
+    "round": 1
+  },
+  {
+    "step": 11,
+    "agent": "travel_agent",
+    "action": "approve",
+    "summary": "בוחר את ETH: 0 פסילות פתוחות, 3 רצונות נענו, 18,450 ש\"ח",
+    "round": 1
+  },
+  {
+    "step": 12,
+    "agent": "budget",
+    "action": "approve",
+    "summary": "כל הנימוקים המספריים ב-tradeoffs תואמים לחישוב",
+    "round": 1
+  },
+  {
+    "step": 13,
+    "agent": "travel_agent",
+    "action": "approve",
+    "summary": "תוכנית feasible ל-ETH: 18,450 ש\"ח מתוך 30,000, 4 tradeoffs",
+    "round": 1
+  }
+]
