@@ -1,0 +1,484 @@
+{
+  "scenario": {
+    "scenario_id": "s4",
+    "trip": {
+      "start_date": "2027-03-07",
+      "end_date": "2027-03-11",
+      "origin": "TLV",
+      "note": "5 ימים. יציאה ביום הראשון וחזרה ביום האחרון."
+    },
+    "group_budget_ils": 17000,
+    "abroad_only": true,
+    "destinations_allowed": [
+      "ETH",
+      "ATH",
+      "LON"
+    ],
+    "travelers": [
+      {
+        "id": "noa",
+        "name": "נועה",
+        "passport_expires": "2030-08-01",
+        "max_steps": null,
+        "dietary": null,
+        "personal_budget_ils": null,
+        "wishes": [
+          "שקט",
+          "טבע"
+        ]
+      },
+      {
+        "id": "dana",
+        "name": "דנה",
+        "passport_expires": "2031-02-15",
+        "max_steps": 10,
+        "dietary": null,
+        "personal_budget_ils": null,
+        "wishes": []
+      },
+      {
+        "id": "itai",
+        "name": "איתי",
+        "passport_expires": "2029-11-30",
+        "max_steps": null,
+        "dietary": "vegetarian",
+        "personal_budget_ils": null,
+        "wishes": [
+          "חיי לילה"
+        ]
+      },
+      {
+        "id": "ran",
+        "name": "רן",
+        "passport_expires": "2030-05-10",
+        "max_steps": null,
+        "dietary": null,
+        "personal_budget_ils": 4500,
+        "wishes": []
+      },
+      {
+        "id": "yael",
+        "name": "יעל",
+        "passport_expires": "2027-05-20",
+        "max_steps": null,
+        "dietary": null,
+        "personal_budget_ils": null,
+        "wishes": []
+      }
+    ]
+  },
+  "round": 3,
+  "trace_so_far": [
+    {
+      "step": 1,
+      "agent": "documents",
+      "action": "veto",
+      "summary": "ETH נפסל (abroad_only), ATH נפסל (הדרכון של יעל). רק LON כשיר, נדרש DOC-UK-ETA לכולם",
+      "round": 1
+    },
+    {
+      "step": 2,
+      "agent": "itinerary",
+      "action": "propose",
+      "summary": "הצעה ל-LON עם פעילויות",
+      "round": 1
+    },
+    {
+      "step": 3,
+      "agent": "budget",
+      "action": "veto",
+      "summary": "עלות כוללת מעל 17,000",
+      "round": 1
+    },
+    {
+      "step": 4,
+      "agent": "itinerary",
+      "action": "revise",
+      "summary": "LON: מלון זול יותר, פחות פעילויות",
+      "round": 2
+    },
+    {
+      "step": 5,
+      "agent": "budget",
+      "action": "veto",
+      "summary": "עלות כוללת עדיין מעל 17,000",
+      "round": 2
+    },
+    {
+      "step": 6,
+      "agent": "itinerary",
+      "action": "revise",
+      "summary": "LON: הטיסות והמלון הזולים ביותר שמתאימים לדנה, בלי פעילויות בתשלום",
+      "round": 3
+    }
+  ],
+  "latest_responses": {
+    "documents": {
+      "agent": "documents",
+      "action": "veto",
+      "eligible_destinations": [
+        "LON"
+      ],
+      "vetoes": [
+        {
+          "city": "ETH",
+          "reason": "abroad_only: אילת אינה בחו\"ל"
+        },
+        {
+          "city": "ATH",
+          "traveler_ids": [
+            "yael"
+          ],
+          "reason": "הדרכון של יעל פג ב-2027-05-20, ונדרש תוקף עד 2027-06-11"
+        }
+      ],
+      "documents": {
+        "LON": [
+          {
+            "doc_id": "DOC-UK-ETA",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "ran",
+              "yael"
+            ],
+            "fee_pp_ils": 75
+          }
+        ]
+      }
+    },
+    "itinerary": {
+      "agent": "itinerary",
+      "action": "revise",
+      "round": 3,
+      "destination": "LON",
+      "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ],
+      "transport": [
+        {
+          "transport_id": "T-LON-F2",
+          "date": "2027-03-07",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "transport_id": "T-LON-R2",
+          "date": "2027-03-11",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ],
+      "lodging": [
+        {
+          "hotel_id": "H-LON-3",
+          "check_in": "2027-03-07",
+          "check_out": "2027-03-11",
+          "rooms": [
+            {
+              "room_type": "double",
+              "traveler_ids": [
+                "noa",
+                "dana"
+              ]
+            },
+            {
+              "room_type": "double",
+              "traveler_ids": [
+                "itai",
+                "ran"
+              ]
+            },
+            {
+              "room_type": "single",
+              "traveler_ids": [
+                "yael"
+              ]
+            }
+          ]
+        }
+      ],
+      "days": [
+        {
+          "date": "2027-03-07",
+          "items": []
+        },
+        {
+          "date": "2027-03-08",
+          "items": []
+        },
+        {
+          "date": "2027-03-09",
+          "items": []
+        },
+        {
+          "date": "2027-03-10",
+          "items": []
+        },
+        {
+          "date": "2027-03-11",
+          "items": []
+        }
+      ],
+      "documents": [
+        {
+          "doc_id": "DOC-UK-ETA",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ]
+    },
+    "accessibility": {
+      "agent": "accessibility",
+      "action": "approve",
+      "round": 3,
+      "violations": []
+    },
+    "budget": {
+      "agent": "budget",
+      "action": "veto",
+      "round": 3,
+      "computed": {
+        "total": 21305,
+        "by_category": {
+          "transport": 13500,
+          "lodging": 5680,
+          "activities": 0,
+          "documents": 375,
+          "local_transport": 1750
+        }
+      },
+      "violations": [
+        "עלות כוללת 21,305 ש\"ח מעל group_budget_ils של 17,000 ש\"ח. זו התוכנית הזולה ביותר ל-LON: טיסות 13,500 לבדן"
+      ]
+    }
+  },
+  "alternative_proposals": [
+    {
+      "relaxes": [
+        "budget"
+      ],
+      "note_from_itinerary": "אותה הצעה ל-LON",
+      "plan": {
+        "destination": "LON",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "ran",
+          "yael"
+        ],
+        "transport": [
+          {
+            "transport_id": "T-LON-F2",
+            "date": "2027-03-07",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "ran",
+              "yael"
+            ]
+          },
+          {
+            "transport_id": "T-LON-R2",
+            "date": "2027-03-11",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "ran",
+              "yael"
+            ]
+          }
+        ],
+        "lodging": [
+          {
+            "hotel_id": "H-LON-3",
+            "check_in": "2027-03-07",
+            "check_out": "2027-03-11",
+            "rooms": [
+              {
+                "room_type": "double",
+                "traveler_ids": [
+                  "noa",
+                  "dana"
+                ]
+              },
+              {
+                "room_type": "double",
+                "traveler_ids": [
+                  "itai",
+                  "ran"
+                ]
+              },
+              {
+                "room_type": "single",
+                "traveler_ids": [
+                  "yael"
+                ]
+              }
+            ]
+          }
+        ],
+        "days": [
+          {
+            "date": "2027-03-07",
+            "items": []
+          },
+          {
+            "date": "2027-03-08",
+            "items": []
+          },
+          {
+            "date": "2027-03-09",
+            "items": []
+          },
+          {
+            "date": "2027-03-10",
+            "items": []
+          },
+          {
+            "date": "2027-03-11",
+            "items": []
+          }
+        ],
+        "documents": [
+          {
+            "doc_id": "DOC-UK-ETA",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "ran",
+              "yael"
+            ]
+          }
+        ]
+      },
+      "budget_from_budget_agent": {
+        "total": 21305,
+        "by_category": {
+          "transport": 13500,
+          "lodging": 5680,
+          "activities": 0,
+          "documents": 375,
+          "local_transport": 1750
+        }
+      }
+    },
+    {
+      "relaxes": [
+        "everyone_travels"
+      ],
+      "note_from_itinerary": "ATH בלי יעל, שהדרכון שלה לא עומד בכלל של שנגן",
+      "plan": {
+        "destination": "ATH",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "ran"
+        ],
+        "transport": [
+          {
+            "transport_id": "T-ATH-F1",
+            "date": "2027-03-07",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "ran"
+            ]
+          },
+          {
+            "transport_id": "T-ATH-R1",
+            "date": "2027-03-11",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "ran"
+            ]
+          }
+        ],
+        "lodging": [
+          {
+            "hotel_id": "H-ATH-2",
+            "check_in": "2027-03-07",
+            "check_out": "2027-03-11",
+            "rooms": [
+              {
+                "room_type": "double",
+                "traveler_ids": [
+                  "noa",
+                  "dana"
+                ]
+              },
+              {
+                "room_type": "double",
+                "traveler_ids": [
+                  "itai",
+                  "ran"
+                ]
+              }
+            ]
+          }
+        ],
+        "days": [
+          {
+            "date": "2027-03-07",
+            "items": []
+          },
+          {
+            "date": "2027-03-08",
+            "items": []
+          },
+          {
+            "date": "2027-03-09",
+            "items": []
+          },
+          {
+            "date": "2027-03-10",
+            "items": []
+          },
+          {
+            "date": "2027-03-11",
+            "items": []
+          }
+        ],
+        "documents": []
+      },
+      "budget_from_budget_agent": {
+        "total": 10180,
+        "by_category": {
+          "transport": 5200,
+          "lodging": 4480,
+          "activities": 0,
+          "documents": 0,
+          "local_transport": 500
+        }
+      }
+    }
+  ]
+}

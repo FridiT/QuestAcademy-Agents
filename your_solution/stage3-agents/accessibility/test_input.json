@@ -1,0 +1,180 @@
+{
+  "scenario_id": "s3",
+  "round": 1,
+  "travelers": [
+    {
+      "id": "noa",
+      "max_steps": null,
+      "dietary": null
+    },
+    {
+      "id": "dana",
+      "max_steps": 10,
+      "dietary": null
+    },
+    {
+      "id": "itai",
+      "max_steps": null,
+      "dietary": "vegetarian"
+    },
+    {
+      "id": "ran",
+      "max_steps": null,
+      "dietary": null
+    },
+    {
+      "id": "yael",
+      "max_steps": null,
+      "dietary": null
+    }
+  ],
+  "proposal": {
+    "destination": "ETH",
+    "lodging": [
+      {
+        "hotel_id": "H-ETH-1",
+        "check_in": "2027-03-21",
+        "check_out": "2027-03-25",
+        "rooms": [
+          {
+            "room_type": "double",
+            "traveler_ids": [
+              "noa",
+              "dana"
+            ]
+          }
+        ]
+      },
+      {
+        "hotel_id": "H-ETH-3",
+        "check_in": "2027-03-21",
+        "check_out": "2027-03-25",
+        "rooms": [
+          {
+            "room_type": "double",
+            "traveler_ids": [
+              "itai",
+              "ran"
+            ]
+          },
+          {
+            "room_type": "single",
+            "traveler_ids": [
+              "yael"
+            ]
+          }
+        ]
+      }
+    ],
+    "days": [
+      {
+        "date": "2027-03-22",
+        "items": [
+          {
+            "activity_id": "A-ETH-03",
+            "start": "10:00",
+            "end": "12:00",
+            "traveler_ids": [
+              "dana",
+              "itai",
+              "yael"
+            ]
+          },
+          {
+            "activity_id": "A-ETH-06",
+            "start": "13:00",
+            "end": "14:30",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "ran",
+              "yael"
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2027-03-23",
+        "items": [
+          {
+            "activity_id": "A-ETH-01",
+            "start": "09:00",
+            "end": "12:00",
+            "traveler_ids": [
+              "noa",
+              "dana"
+            ]
+          },
+          {
+            "activity_id": "A-ETH-03",
+            "start": "10:00",
+            "end": "12:00",
+            "traveler_ids": [
+              "itai",
+              "ran",
+              "yael"
+            ]
+          },
+          {
+            "activity_id": "A-ETH-05",
+            "start": "13:00",
+            "end": "14:30",
+            "traveler_ids": [
+              "noa",
+              "itai",
+              "ran"
+            ]
+          },
+          {
+            "activity_id": "A-ETH-08",
+            "start": "15:00",
+            "end": "17:00",
+            "traveler_ids": [
+              "dana",
+              "yael"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "facts": {
+    "hotels": {
+      "H-ETH-1": {
+        "steps": 0
+      },
+      "H-ETH-3": {
+        "steps": 24
+      }
+    },
+    "activities": {
+      "A-ETH-01": {
+        "category": "nature",
+        "steps": 8,
+        "vegetarian_ok": null
+      },
+      "A-ETH-03": {
+        "category": "culture",
+        "steps": 40,
+        "vegetarian_ok": null
+      },
+      "A-ETH-05": {
+        "category": "food",
+        "steps": 0,
+        "vegetarian_ok": false
+      },
+      "A-ETH-06": {
+        "category": "food",
+        "steps": 0,
+        "vegetarian_ok": true
+      },
+      "A-ETH-08": {
+        "category": "relax",
+        "steps": 0,
+        "vegetarian_ok": null
+      }
+    },
+    "step_rule": "steps = מספר המדרגות שצריך לעלות כדי להגיע למקום (בכניסה ובדרך לחדר או לאולם). למטייל עם max_steps אסור מקום עם steps גדול ממנו."
+  }
+}

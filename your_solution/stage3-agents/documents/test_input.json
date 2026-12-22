@@ -1,0 +1,74 @@
+{
+  "scenario_id": "s4",
+  "trip": {
+    "start_date": "2027-03-07",
+    "end_date": "2027-03-11"
+  },
+  "abroad_only": true,
+  "destinations_allowed": [
+    "ETH",
+    "ATH",
+    "LON"
+  ],
+  "travelers": [
+    {
+      "id": "noa",
+      "passport_expires": "2030-08-01"
+    },
+    {
+      "id": "dana",
+      "passport_expires": "2031-02-15"
+    },
+    {
+      "id": "itai",
+      "passport_expires": "2029-11-30"
+    },
+    {
+      "id": "ran",
+      "passport_expires": "2030-05-10"
+    },
+    {
+      "id": "yael",
+      "passport_expires": "2027-05-20"
+    }
+  ],
+  "rules": {
+    "destinations": {
+      "ETH": {
+        "name": "אילת",
+        "abroad": false,
+        "passport": null,
+        "documents": []
+      },
+      "ATH": {
+        "name": "אתונה",
+        "abroad": true,
+        "passport": {
+          "type": "schengen",
+          "min_validity_months_after_departure": 3,
+          "note": "יוון שייכת ל\"אזור שנגן\": קבוצת מדינות באירופה עם כללי כניסה משותפים. בהן הדרכון חייב להיות תקף לפחות 3 חודשים אחרי תאריך היציאה"
+        },
+        "documents": []
+      },
+      "LON": {
+        "name": "לונדון",
+        "abroad": true,
+        "passport": {
+          "type": "valid_through_stay",
+          "note": "בבריטניה הדרכון חייב להיות תקף עד סוף השהות"
+        },
+        "documents": [
+          "DOC-UK-ETA"
+        ]
+      }
+    },
+    "documents": {
+      "DOC-UK-ETA": {
+        "name": "אישור כניסה אלקטרוני לבריטניה (ETA)",
+        "fee_pp_ils": 75,
+        "per_traveler": true,
+        "note": "נדרש לכל מטייל ישראלי שנכנס לבריטניה. מוגש מראש, לכל מטייל בנפרד"
+      }
+    }
+  }
+}

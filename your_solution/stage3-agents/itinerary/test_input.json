@@ -1,0 +1,455 @@
+{
+  "scenario_id": "s2",
+  "round": 2,
+  "destination": "ETH",
+  "trip": {
+    "start_date": "2027-03-11",
+    "end_date": "2027-03-15"
+  },
+  "group_budget_ils": 17500,
+  "travelers": [
+    {
+      "id": "noa",
+      "max_steps": null,
+      "dietary": null,
+      "personal_budget_ils": null,
+      "wishes": [
+        "שקט",
+        "טבע"
+      ]
+    },
+    {
+      "id": "dana",
+      "max_steps": 10,
+      "dietary": null,
+      "personal_budget_ils": null,
+      "wishes": []
+    },
+    {
+      "id": "itai",
+      "max_steps": null,
+      "dietary": "vegetarian",
+      "personal_budget_ils": null,
+      "wishes": [
+        "חיי לילה"
+      ]
+    },
+    {
+      "id": "ran",
+      "max_steps": null,
+      "dietary": null,
+      "personal_budget_ils": 3200,
+      "wishes": []
+    },
+    {
+      "id": "yael",
+      "max_steps": null,
+      "dietary": null,
+      "personal_budget_ils": null,
+      "wishes": []
+    }
+  ],
+  "previous_vetoes": [
+    {
+      "from": "accessibility",
+      "item_id": "A-ETH-03",
+      "date": "2027-03-12",
+      "traveler_id": "dana",
+      "reason": "A-ETH-03 כולל 40 מדרגות, והמקסימום של דנה הוא 10"
+    },
+    {
+      "from": "travel_agent_code_check",
+      "item_id": "A-ETH-06",
+      "date": "2027-03-13",
+      "reason": "A-ETH-06 סגורה בשבת (days בלי sat)"
+    },
+    {
+      "from": "budget",
+      "traveler_id": "ran",
+      "reason": "העלות האישית של רן בהצעה הקודמת היא 3,635 ש\"ח, מעל התקרה של 3,200 ש\"ח"
+    }
+  ],
+  "data": {
+    "transport": [
+      {
+        "id": "T-ETH-F1",
+        "direction": "outbound",
+        "mode": "flight",
+        "depart": "07:30",
+        "arrive": "08:25",
+        "price_pp": 280,
+        "days": [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ]
+      },
+      {
+        "id": "T-ETH-F2",
+        "direction": "outbound",
+        "mode": "flight",
+        "depart": "17:30",
+        "arrive": "18:25",
+        "price_pp": 280,
+        "days": [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu"
+        ]
+      },
+      {
+        "id": "T-ETH-B1",
+        "direction": "outbound",
+        "mode": "bus",
+        "depart": "08:00",
+        "arrive": "13:00",
+        "price_pp": 120,
+        "days": [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ]
+      },
+      {
+        "id": "T-ETH-R1",
+        "direction": "return",
+        "mode": "flight",
+        "depart": "12:30",
+        "arrive": "13:25",
+        "price_pp": 280,
+        "days": [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ]
+      },
+      {
+        "id": "T-ETH-R2",
+        "direction": "return",
+        "mode": "flight",
+        "depart": "19:30",
+        "arrive": "20:25",
+        "price_pp": 280,
+        "days": [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu"
+        ]
+      },
+      {
+        "id": "T-ETH-B2",
+        "direction": "return",
+        "mode": "bus",
+        "depart": "09:00",
+        "arrive": "14:00",
+        "price_pp": 120,
+        "days": [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ]
+      }
+    ],
+    "hotels": [
+      {
+        "id": "H-ETH-1",
+        "name": "מלון \"ים סוף\" - ריזורט שקט על החוף",
+        "steps": 0,
+        "quiet": true,
+        "room_price_per_night": {
+          "single": 600,
+          "double": 900
+        }
+      },
+      {
+        "id": "H-ETH-2",
+        "name": "מלון \"הטיילת\" - במרכז הבילוי",
+        "steps": 4,
+        "quiet": false,
+        "room_price_per_night": {
+          "single": 500,
+          "double": 700
+        }
+      },
+      {
+        "id": "H-ETH-3",
+        "name": "אכסניית \"הר\"",
+        "steps": 24,
+        "quiet": false,
+        "room_price_per_night": {
+          "single": 250,
+          "double": 380
+        }
+      }
+    ],
+    "activities": [
+      {
+        "id": "A-ETH-01",
+        "name": "שנורקלינג בשמורת חוף האלמוגים",
+        "category": "nature",
+        "price_pp": 45,
+        "duration_min": 180,
+        "days": [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat"
+        ],
+        "open": "08:30",
+        "close": "17:00",
+        "hours_override": {},
+        "steps": 8,
+        "quiet": true,
+        "vegetarian_ok": null
+      },
+      {
+        "id": "A-ETH-02",
+        "name": "טיול ג'יפים בהרי אילת",
+        "category": "nature",
+        "price_pp": 220,
+        "duration_min": 300,
+        "days": [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "open": "08:00",
+        "close": "17:00",
+        "hours_override": {
+          "fri": [
+            "08:00",
+            "14:00"
+          ]
+        },
+        "steps": 2,
+        "quiet": false,
+        "vegetarian_ok": null
+      },
+      {
+        "id": "A-ETH-03",
+        "name": "המצפה התת-ימי",
+        "category": "culture",
+        "price_pp": 95,
+        "duration_min": 120,
+        "days": [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "open": "09:00",
+        "close": "16:00",
+        "hours_override": {
+          "fri": [
+            "09:00",
+            "13:00"
+          ]
+        },
+        "steps": 40,
+        "quiet": false,
+        "vegetarian_ok": null
+      },
+      {
+        "id": "A-ETH-04",
+        "name": "שייט שקיעה בים סוף",
+        "category": "relax",
+        "price_pp": 120,
+        "duration_min": 120,
+        "days": [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "open": "17:00",
+        "close": "19:00",
+        "hours_override": {},
+        "steps": 6,
+        "quiet": true,
+        "vegetarian_ok": null
+      },
+      {
+        "id": "A-ETH-05",
+        "name": "מסעדת דגים \"הנמל\"",
+        "category": "food",
+        "price_pp": 180,
+        "duration_min": 90,
+        "days": [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "open": "12:00",
+        "close": "23:00",
+        "hours_override": {
+          "fri": [
+            "12:00",
+            "15:00"
+          ]
+        },
+        "steps": 0,
+        "quiet": false,
+        "vegetarian_ok": false
+      },
+      {
+        "id": "A-ETH-06",
+        "name": "מסעדה צמחונית \"הפרדס\"",
+        "category": "food",
+        "price_pp": 140,
+        "duration_min": 90,
+        "days": [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "open": "12:00",
+        "close": "22:00",
+        "hours_override": {
+          "fri": [
+            "12:00",
+            "15:00"
+          ]
+        },
+        "steps": 0,
+        "quiet": false,
+        "vegetarian_ok": true
+      },
+      {
+        "id": "A-ETH-07",
+        "name": "בר ומועדון \"אלמוג\"",
+        "category": "nightlife",
+        "price_pp": 90,
+        "duration_min": 180,
+        "days": [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat"
+        ],
+        "open": "20:30",
+        "close": "23:30",
+        "hours_override": {},
+        "steps": 0,
+        "quiet": false,
+        "vegetarian_ok": null
+      },
+      {
+        "id": "A-ETH-08",
+        "name": "ספא ובריכת מים מינרליים",
+        "category": "relax",
+        "price_pp": 160,
+        "duration_min": 120,
+        "days": [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "open": "10:00",
+        "close": "18:00",
+        "hours_override": {
+          "fri": [
+            "10:00",
+            "14:00"
+          ]
+        },
+        "steps": 0,
+        "quiet": true,
+        "vegetarian_ok": null
+      },
+      {
+        "id": "A-ETH-09",
+        "name": "מסעדת בשרים \"האש\"",
+        "category": "food",
+        "price_pp": 220,
+        "duration_min": 90,
+        "days": [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "open": "12:00",
+        "close": "23:00",
+        "hours_override": {},
+        "steps": 0,
+        "quiet": false,
+        "vegetarian_ok": false
+      },
+      {
+        "id": "A-ETH-10",
+        "name": "ברים בטיילת - ערב קוקטיילים",
+        "category": "nightlife",
+        "price_pp": 110,
+        "duration_min": 150,
+        "days": [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat"
+        ],
+        "open": "21:00",
+        "close": "23:30",
+        "hours_override": {},
+        "steps": 2,
+        "quiet": false,
+        "vegetarian_ok": null
+      }
+    ],
+    "rules": {
+      "transfer_min": 30,
+      "timing": {
+        "flight_checkin_buffer_min": 180,
+        "bus_buffer_min": 30,
+        "note": "אחרי הנחיתה או ההגעה צריך זמן העברה למלון (transfer_min). לפני היציאה צריך להגיע לשדה או לתחנה בזמן (buffer), פלוס זמן העברה."
+      },
+      "shabbat": "בישראל אין טיסות ואוטובוסים בשבת. מקומות עם days בלי sat סגורים בשבת. בשישי רבים נסגרים מוקדם (hours_override).",
+      "room_types": {
+        "single": 1,
+        "double": 2
+      }
+    }
+  }
+}
