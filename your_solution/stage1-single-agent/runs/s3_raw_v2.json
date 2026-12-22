@@ -1,0 +1,296 @@
+{
+  "budget": {
+    "by_category": {
+      "activities": 7060,
+      "documents": 0,
+      "local_transport": 0,
+      "lodging": 8400,
+      "transport": 2800
+    },
+    "total": 18260
+  },
+  "days": [
+    {
+      "date": "2027-03-21",
+      "items": [
+        {
+          "activity_id": "A-ETH-01",
+          "end": "12:30",
+          "start": "09:30",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-06",
+          "end": "14:30",
+          "start": "13:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-04",
+          "end": "19:00",
+          "start": "17:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-07",
+          "end": "23:30",
+          "start": "20:30",
+          "traveler_ids": [
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-22",
+      "items": [
+        {
+          "activity_id": "A-ETH-08",
+          "end": "12:00",
+          "start": "10:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-06",
+          "end": "14:30",
+          "start": "13:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-23",
+      "items": [
+        {
+          "activity_id": "A-ETH-02",
+          "end": "13:00",
+          "start": "08:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-06",
+          "end": "15:00",
+          "start": "13:30",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-10",
+          "end": "23:30",
+          "start": "21:00",
+          "traveler_ids": [
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-24",
+      "items": [
+        {
+          "activity_id": "A-ETH-01",
+          "end": "13:00",
+          "start": "10:00",
+          "traveler_ids": [
+            "noa",
+            "dana"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-03",
+          "end": "12:00",
+          "start": "10:00",
+          "traveler_ids": [
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-06",
+          "end": "19:30",
+          "start": "18:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-07",
+          "end": "23:30",
+          "start": "20:30",
+          "traveler_ids": [
+            "itai",
+            "yael"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-25",
+      "items": [
+        {
+          "activity_id": "A-ETH-06",
+          "end": "13:30",
+          "start": "12:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ]
+    }
+  ],
+  "destination": "ETH",
+  "documents": [],
+  "lodging": [
+    {
+      "check_in": "2027-03-21",
+      "check_out": "2027-03-25",
+      "hotel_id": "H-ETH-1",
+      "rooms": [
+        {
+          "room_type": "double",
+          "traveler_ids": [
+            "noa",
+            "dana"
+          ]
+        }
+      ]
+    },
+    {
+      "check_in": "2027-03-21",
+      "check_out": "2027-03-25",
+      "hotel_id": "H-ETH-2",
+      "rooms": [
+        {
+          "room_type": "double",
+          "traveler_ids": [
+            "itai",
+            "ran"
+          ]
+        },
+        {
+          "room_type": "single",
+          "traveler_ids": [
+            "yael"
+          ]
+        }
+      ]
+    }
+  ],
+  "scenario_id": "s3",
+  "status": "feasible",
+  "tradeoffs": [
+    {
+      "decision": "אתונה נפסלה והקבוצה טסה לאילת",
+      "issue": "הדרכון של יעל פג ב-2027-05-20, ויוון דורשת תוקף של 3 חודשים לפחות אחרי היציאה (עד 2027-06-25)",
+      "reason": "באילת לא נדרש דרכון. לונדון מותרת ליעל, אבל דורשת אישור ETA לכל מטייל והטיסות אליה יקרות בהרבה",
+      "traveler_id": "yael"
+    },
+    {
+      "decision": "נועה ודנה במלון השקט על החוף, איתי, רן ויעל במלון בטיילת. הבילויים בערב הם רק לאיתי, רן ויעל",
+      "issue": "נועה רוצה שקט וטבע ואיתי רוצה חיי לילה",
+      "reason": "כל אחד ישן בסביבה שמתאימה לו. טיול הג'יפים והמסעדה אינם מוגדרים שקטים, ולכן הרצון של נועה בשקט נענה רק בחלקו",
+      "traveler_id": "noa"
+    },
+    {
+      "decision": "כל הארוחות המשותפות הן במסעדת \"הפרדס\"",
+      "issue": "איתי צמחוני, ובאילת יש רק מסעדה אחת שמתאימה לצמחונים",
+      "reason": "כך כולם אוכלים יחד בלי להפר את המגבלה, במחיר של פחות גיוון",
+      "traveler_id": "itai"
+    },
+    {
+      "decision": "איתי, רן ויעל הולכים למצפה, ובאותו זמן דנה ונועה בשנורקלינג",
+      "issue": "דנה לא יכולה לעלות יותר מ-10 מדרגות, ובמצפה התת-ימי יש 40",
+      "reason": "כל המקומות שדנה מגיעה אליהם הם עד 8 מדרגות",
+      "traveler_id": "dana"
+    },
+    {
+      "decision": "רן חולק חדר זוגי עם איתי ומוותר על הספא ועל ערב המועדון השני",
+      "issue": "לרן תקציב אישי של עד 6000 ש\"ח",
+      "reason": "העלות האישית של רן היא 3340 ש\"ח: תחבורה 560, לינה 1400, פעילויות 1380",
+      "traveler_id": "ran"
+    }
+  ],
+  "transport": [
+    {
+      "date": "2027-03-21",
+      "transport_id": "T-ETH-F1",
+      "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ]
+    },
+    {
+      "date": "2027-03-25",
+      "transport_id": "T-ETH-R2",
+      "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ]
+    }
+  ],
+  "traveler_ids": [
+    "noa",
+    "dana",
+    "itai",
+    "ran",
+    "yael"
+  ]
+}

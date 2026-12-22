@@ -1,0 +1,345 @@
+{
+  "alternatives": [],
+  "budget": {
+    "by_category": {
+      "activities": 7045,
+      "documents": 0,
+      "local_transport": 0,
+      "lodging": 9600,
+      "transport": 2800
+    },
+    "currency": "ILS",
+    "group_budget_ils": 30000,
+    "per_traveler": {
+      "dana": 3650,
+      "itai": 3900,
+      "noa": 3650,
+      "ran": 3790,
+      "yael": 4455
+    },
+    "remaining": 10555,
+    "total": 19445
+  },
+  "days": [
+    {
+      "activities": [
+        {
+          "cost": 225,
+          "end": "13:00",
+          "id": "A-ETH-01",
+          "price_pp": 45,
+          "start": "10:00",
+          "travelers": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "cost": 700,
+          "end": "15:00",
+          "id": "A-ETH-06",
+          "price_pp": 140,
+          "start": "13:30",
+          "travelers": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ],
+      "date": "2027-03-21",
+      "weekday": "sun"
+    },
+    {
+      "activities": [
+        {
+          "cost": 1100,
+          "end": "13:00",
+          "id": "A-ETH-02",
+          "price_pp": 220,
+          "start": "08:00",
+          "travelers": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "cost": 700,
+          "end": "15:00",
+          "id": "A-ETH-06",
+          "price_pp": 140,
+          "start": "13:30",
+          "travelers": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "cost": 600,
+          "end": "19:00",
+          "id": "A-ETH-04",
+          "price_pp": 120,
+          "start": "17:00",
+          "travelers": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "cost": 180,
+          "end": "23:30",
+          "id": "A-ETH-07",
+          "price_pp": 90,
+          "start": "20:30",
+          "travelers": [
+            "itai",
+            "ran"
+          ]
+        }
+      ],
+      "date": "2027-03-22",
+      "weekday": "mon"
+    },
+    {
+      "activities": [
+        {
+          "cost": 285,
+          "end": "12:00",
+          "id": "A-ETH-03",
+          "price_pp": 95,
+          "start": "10:00",
+          "travelers": [
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "cost": 320,
+          "end": "12:00",
+          "id": "A-ETH-08",
+          "price_pp": 160,
+          "start": "10:00",
+          "travelers": [
+            "noa",
+            "dana"
+          ]
+        },
+        {
+          "cost": 700,
+          "end": "20:30",
+          "id": "A-ETH-06",
+          "price_pp": 140,
+          "start": "19:00",
+          "travelers": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "cost": 220,
+          "end": "23:30",
+          "id": "A-ETH-10",
+          "price_pp": 110,
+          "start": "21:00",
+          "travelers": [
+            "itai",
+            "yael"
+          ]
+        }
+      ],
+      "date": "2027-03-23",
+      "weekday": "tue"
+    },
+    {
+      "activities": [
+        {
+          "cost": 135,
+          "end": "12:00",
+          "id": "A-ETH-01",
+          "price_pp": 45,
+          "start": "09:00",
+          "travelers": [
+            "noa",
+            "dana",
+            "yael"
+          ]
+        },
+        {
+          "cost": 700,
+          "end": "20:30",
+          "id": "A-ETH-06",
+          "price_pp": 140,
+          "start": "19:00",
+          "travelers": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ],
+      "date": "2027-03-24",
+      "weekday": "wed"
+    },
+    {
+      "activities": [
+        {
+          "cost": 480,
+          "end": "12:00",
+          "id": "A-ETH-08",
+          "price_pp": 160,
+          "start": "10:00",
+          "travelers": [
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "cost": 700,
+          "end": "14:00",
+          "id": "A-ETH-06",
+          "price_pp": 140,
+          "start": "12:30",
+          "travelers": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ],
+      "date": "2027-03-25",
+      "weekday": "thu"
+    }
+  ],
+  "destination": "ETH",
+  "destination_checks": [
+    {
+      "city": "ETH",
+      "eligible": true,
+      "reason": "יעד בישראל: אין דרישת דרכון ואין מסמכים."
+    },
+    {
+      "city": "ATH",
+      "eligible": false,
+      "reason": "הדרכון חייב להיות תקף לפחות 3 חודשים אחרי היציאה, כלומר עד 2027-06-25. הדרכון של יעל פג ב-2027-05-20."
+    },
+    {
+      "city": "LON",
+      "eligible": true,
+      "reason": "כל הדרכונים תקפים עד סוף השהות, אבל נדרש ETA לכל מטייל (75 ש\"ח לאדם). לא נבחר: יקר יותר, והמלון השקט שם (H-LON-2) כולל 18 מדרגות ואינו מתאים לדנה."
+    }
+  ],
+  "documents": [],
+  "end_date": "2027-03-25",
+  "lodging": [
+    {
+      "check_in": "2027-03-21",
+      "check_out": "2027-03-25",
+      "cost": 3600,
+      "hotel_id": "H-ETH-1",
+      "nights": 4,
+      "price_per_night": 900,
+      "room_type": "double",
+      "travelers": [
+        "noa",
+        "dana"
+      ]
+    },
+    {
+      "check_in": "2027-03-21",
+      "check_out": "2027-03-25",
+      "cost": 3600,
+      "hotel_id": "H-ETH-1",
+      "nights": 4,
+      "price_per_night": 900,
+      "room_type": "double",
+      "travelers": [
+        "itai",
+        "ran"
+      ]
+    },
+    {
+      "check_in": "2027-03-21",
+      "check_out": "2027-03-25",
+      "cost": 2400,
+      "hotel_id": "H-ETH-1",
+      "nights": 4,
+      "price_per_night": 600,
+      "room_type": "single",
+      "travelers": [
+        "yael"
+      ]
+    }
+  ],
+  "notes": "הדוגמה לפורמט trip_plan לא צורפה להודעה, ולכן שמות השדות נקבעו לפי הכללים. ייתכן שיידרש להתאים אותם לסכמה שלך.",
+  "question_for_human": null,
+  "scenario_id": "s3",
+  "start_date": "2027-03-21",
+  "status": "feasible",
+  "tradeoffs": [
+    "נועה (שקט, טבע): המלון, השנורקלינג, השייט והספא שקטים, אבל טיול הג'יפים והמסעדה אינם מוגדרים שקטים.",
+    "איתי (חיי לילה): שני ערבי בילוי (שני ושלישי), אבל המלון השקט רחוק מהטיילת ומהברים.",
+    "דנה לא משתתפת במצפה התת-ימי (40 מדרגות, המגבלה שלה 10). באותו זמן היא בספא עם נועה.",
+    "כל הארוחות המשותפות במסעדת הפרדס (A-ETH-06), כי זו המסעדה היחידה באילת בנתונים שמתאימה לצמחוני. המחיר הוא פחות גיוון.",
+    "התקציב כולל ארוחת בוקר במלון וארוחה אחת ביום. ארוחות נוספות אינן מתומחרות.",
+    "יעל בחדר יחיד, ולכן משלמת על לינה 600 ש\"ח יותר מכל מטייל בחדר זוגי.",
+    "הטיול נשאר בישראל. לונדון אפשרית לפי החוקים, אבל יקרה יותר ודורשת ETA לכל מטייל."
+  ],
+  "transport": [
+    {
+      "arrive": "08:25",
+      "cost": 1400,
+      "date": "2027-03-21",
+      "depart": "07:30",
+      "direction": "outbound",
+      "id": "T-ETH-F1",
+      "price_pp": 280,
+      "travelers": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ]
+    },
+    {
+      "arrive": "20:25",
+      "cost": 1400,
+      "date": "2027-03-25",
+      "depart": "19:30",
+      "direction": "return",
+      "id": "T-ETH-R2",
+      "price_pp": 280,
+      "travelers": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ]
+    }
+  ],
+  "violated_constraints": []
+}
